@@ -1,0 +1,85 @@
+<style>
+  .home-container {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to right, #ff9933, #ffffff, #138808);
+    min-height: 100vh;
+  }
+
+  .brand {
+    font-size: 48px;
+    font-weight: bold;
+    color: #0d6efd;
+    margin-bottom: 10px;
+  }
+
+  .tagline {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 40px;
+  }
+
+  .card-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .card {
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  }
+
+  .card h3 {
+    color: #198754;
+    margin-bottom: 10px;
+  }
+
+  .card p {
+    color: #555;
+  }
+
+  .shop-btn {
+    margin-top: 40px;
+    padding: 12px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 25px;
+    background-color: #0d6efd;
+    color: white;
+    cursor: pointer;
+  }
+
+  .shop-btn:hover {
+    background-color: #084298;
+  }
+</style>
+
+<div class="home-container">
+  <div class="brand">{{ title }}</div>
+  <div class="tagline">{{ subtitle }}</div>
+
+  <div class="card-box">
+    <div class="card">
+      <h3>Quality Products</h3>
+      <p>Top-quality items at affordable prices.</p>
+    </div>
+
+    <div class="card">
+      <h3>Fast Delivery</h3>
+      <p>Quick and safe delivery across India.</p>
+    </div>
+
+    <div class="card">
+      <h3>Secure Payment</h3>
+      <p>100% secure and trusted payment methods.</p>
+    </div>
+  </div>
+
+  <button class="shop-btn">Start Shopping</button>
+</div>
+

@@ -1,0 +1,105 @@
+
+
+
+
+
+
+
+
+<style>
+    .card-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .card {
+        width: 250px;
+        padding: 15px;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        background: #fff;
+    }
+
+    .product-img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-bottom: 10px;
+    }
+
+     
+    .menu-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #0d6efd;
+      padding: 10px 20px;
+    }
+
+    .logo {
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    input {
+      padding: 6px 10px;
+      border-radius: 4px;
+      border: none;
+      outline: none;
+    }
+  </style>
+
+
+<body>
+
+  <nav class="menu-bar">
+    <a href="#" class="logo">MySite</a>
+
+    <ul>
+  <li><a routerLink="Home">Home</a></li>
+  <li><a>Products</a></li>
+</ul>
+
+
+    <input type="text" placeholder="Search...">
+  </nav>
+
+</body>
+
+<div class="card-container">
+  @for(item of products; track item.id){
+    <a class="card-link" [routerLink]="['/singlelistview', item.id]">
+      <div class="card">
+        <img [src]="item.image" alt="Product Image" class="product-img"/>
+        <h2>{{ item.title }}</h2>
+        <p>{{ item.price }}</p>
+      </div>
+    </a>
+  }
+</div>
+<footer class="simple-footer">
+  <p>© 2025 FakeStore</p>
+  <p>Ernakulam, Kerala, India</p>
+</footer>
